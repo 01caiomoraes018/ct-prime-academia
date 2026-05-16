@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planos - CT PRIME</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --cor-fundo: #121212;
+            --cor-card: #1b1f54; 
+            --cor-destaque: #ffffff;
+            --cor-texto: #ffffff;
+        }
+
+        body {
+            background: linear-gradient(rgba(5, 7, 24, 0.92), rgba(5, 7, 24, 0.92)), 
+                        url('img3.png') no-repeat center center fixed; 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: 'Montserrat', sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            overflow: hidden; /* Remove o scroll do mouse */
+        }
+
+        .planos-wrapper {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .card-plano {
+            background-color: var(--cor-card);
+            border-radius: 20px;
+            width: 310px;
+            padding: 60px 25px 0 25px;
+            text-align: center;
+            color: var(--cor-texto);
+            position: relative;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.8);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 55px;
+            display: flex;
+            flex-direction: column;
+            backdrop-filter: blur(5px);
+        }
+
+        .card-plano:hover {
+            transform: translateY(-10px);
+            border-color: var(--cor-destaque);
+        }
+
+        .card-aguia {
+            transform: scale(1.05);
+            z-index: 2;
+        }
+
+        .foto-unidade {
+            width: 110px;
+            height: 110px;
+            background: #000000;
+            border-radius: 50%;
+            position: absolute;
+            top: -55px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+            overflow: hidden;
+            border: 4px solid var(--cor-card);
+        }
+
+        .foto-unidade img {
+            width: 80%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        .card-plano h2 {
+            font-size: 2.1rem;
+            margin: 10px 0 5px 0;
+            font-weight: 900;
+            text-transform: uppercase;
+        }
+
+        .tipo-plano {
+            font-weight: bold;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            display: block;
+            font-size: 0.9rem;
+        }
+
+        .beneficios {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        .beneficios li {
+            padding: 10px 0;
+            font-size: 0.85rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .preco-box {
+            margin-bottom: 25px;
+        }
+
+        .por-preco {
+            font-size: 2.5rem;
+            font-weight: 900;
+            display: block;
+        }
+
+        .btn-acao {
+            display: block;
+            text-decoration: none;
+            background-color: rgba(0, 0, 0, 0.6); 
+            color: #ffffff;
+            padding: 20px;
+            font-weight: bold;
+            font-size: 1rem;
+            text-transform: uppercase;
+            border-radius: 0 0 20px 20px;
+            margin-left: -25px; 
+            width: calc(100% + 50px);
+            box-sizing: border-box;
+            transition: all 0.3s;
+        }
+
+        .btn-acao:hover {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+
+        /* AJUSTADO: Botão voltar idêntico ao da tela conhecer */
+        .footer-controles {
+            margin-top: 40px;
+            flex-shrink: 0;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin: 0 auto;
+            padding: 12px 30px;
+            background: #1b1f54;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 900;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn-voltar:hover { 
+            background: #ffffff; 
+            color: #000000; 
+        }
+
+        @media (max-width: 1000px) {
+            .card-aguia { transform: scale(1); }
+            .planos-wrapper { padding-top: 50px; }
+            body { 
+                background-attachment: scroll;
+                overflow: auto; /* Permite scroll no celular se faltar espaço */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="planos-wrapper">
+        
+        <!-- CARD MENSAL -->
+        <div class="card-plano">
+            <div class="foto-unidade"><img src="img tubarao.jpeg" alt="Logo CT Prime"></div>
+            <h2>MENSAL</h2>
+            <span class="tipo-plano">PLANO BÁSICO</span>
+            <ul class="beneficios">
+                <li>✅ Avaliação física</li>
+                <li>✅ Treino personalizado</li>
+                <li>✅ Todas as modalidades</li>
+                <li>✅ Estacionamento</li>
+            </ul>
+            <div class="preco-box"><span class="por-preco">R$ 99,90</span></div>
+            <a href="https://wa.me/5518996099788?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Plano%20Mensal" class="btn-acao">ASSINAR MENSAL</a>
+        </div>
+
+        <!-- CARD TRIMESTRAL -->
+        <div class="card-plano card-aguia">
+            <div class="foto-unidade"><img src="img tubarao.jpeg" alt="Logo CT Prime"></div>
+            <h2>TRIMESTRAL</h2>
+            <span class="tipo-plano">MAIS POPULAR</span>
+            <ul class="beneficios">
+                <li>✅ Avaliação física</li>
+                <li>✅ Treino personalizado</li>
+                <li>✅ Aulas coletivas</li>
+                <li>✅ Treine em toda a rede</li>
+            </ul>
+            <div class="preco-box"><span class="por-preco">R$ 269,70</span></div>
+            <a href="https://wa.me/5518996099788?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Plano%20Trimestral" class="btn-acao">ASSINAR TRIMESTRAL</a>
+        </div>
+
+        <!-- CARD SEMESTRAL -->
+        <div class="card-plano">
+            <div class="foto-unidade"><img src="img tubarao.jpeg" alt="Logo CT Prime"></div>
+            <h2>SEMESTRAL</h2>
+            <span class="tipo-plano">MELHOR CUSTO</span>
+            <ul class="beneficios">
+                <li>✅ Avaliação física</li>
+                <li>✅ Treino personalizado</li>
+                <li>✅ Área de musculação</li>
+                <li>✅ Sem carência</li>
+            </ul>
+            <div class="preco-box"><span class="por-preco">R$ 479,40</span></div>
+            <a href="https://wa.me/5518996099788?text=Olá!%20Gostaria%20de%20saber%20mais%20sobre%20o%20Plano%20Semestral" class="btn-acao">ASSINAR SEMESTRAL</a>
+        </div>
+
+    </div>
+
+    <!-- CONTAINER E BOTÃO IGUAIS AO DO CÓDIGO CONHECER -->
+    <div class="footer-controles">
+        <a href="index.html" class="btn-voltar">VOLTAR</a>
+    </div>
+
+</body>
+</html>

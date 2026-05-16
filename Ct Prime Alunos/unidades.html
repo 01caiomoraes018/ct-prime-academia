@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Localização - CT PRIME</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        /* Reset para garantir que não haja bordas brancas na página */
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* Fundo total da página preto */
+            height: 100vh;    /* Define a altura do corpo como a altura da tela */
+            height: 100dvh;
+            overflow: hidden; /* TRAVA O SCROLL DA PÁGINA */
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; /* Garante o botão de voltar lá embaixo */
+            align-items: center;
+            box-sizing: border-box;
+        }
+
+        .localizacao-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-grow: 1;      /* Ocupa o espaço central da tela */
+            width: 100vw;     /* Garante a largura total da tela */
+            padding: 20px;    /* Evita que o card toque as bordas em telas pequenas */
+            background-color: #000000; 
+            overflow: hidden; /* TRAVA O SCROLL INTERNO */
+            box-sizing: border-box;
+        }
+
+        .card-local {
+            background-color: #ffffff; 
+            width: 100%;
+            max-width: 600px; 
+            max-height: 85vh; /* Ajustado levemente para dar margem confortável ao botão voltar */
+            border-radius: 25px;
+            border: 2px solid #1b1f54; 
+            overflow: hidden;
+            font-family: 'Montserrat', sans-serif;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        }
+
+        .foto-local {
+            width: 100%;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .foto-local img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .conteudo-local {
+            padding: 30px 25px;
+            text-align: left;
+        }
+
+        .conteudo-local h2 {
+            color: #1b1f54; 
+            font-weight: 900;
+            font-size: 1.8rem;
+            margin: 0 0 15px 0;
+            letter-spacing: 1px;
+        }
+
+        .detalhes-endereco {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .icon-pin {
+            font-size: 1.5rem;
+        }
+
+        .detalhes-endereco p {
+            color: #333333; 
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            font-weight: 600;
+        }
+
+        .btn-rota {
+            display: block;
+            background-color: #1b1f54; 
+            color: #ffffff; 
+            text-align: center;
+            text-decoration: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: 900;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-rota:hover {
+            background-color: #000000;
+            color: #ffffff;
+            transform: translateY(-3px);
+        }
+
+        /* CONTAINER E ESTILO DO BOTÃO DE VOLTAR PADRONIZADO */
+        .footer-controles {
+            padding-bottom: 25px;
+            flex-shrink: 0;
+            text-align: center;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin: 0 auto;
+            padding: 12px 30px;
+            background: #1b1f54;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 900;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .btn-voltar:hover { 
+            background: #ffffff; 
+            color: #000000; 
+        }
+
+        @media (max-width: 480px) {
+            .card-local {
+                max-width: 100%;
+            }
+            .foto-local {
+                height: 180px; 
+            }
+            body {
+                overflow: auto; /* Permite scroll em celulares antigos ou muito pequenos se faltar espaço */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- CONTEÚDO CENTRAL: LOCALIZAÇÃO -->
+    <div class="localizacao-wrapper">
+        <div class="card-local">
+            <div class="foto-local">
+                <img src="imgdia.jpeg" alt="Unidade CT Prime Assis">
+            </div>
+
+            <div class="conteudo-local">
+                <h2>ASSIS (SP)</h2>
+                
+                <div class="detalhes-endereco">
+                    <span class="icon-pin">📍</span>
+                    <p>
+                        Av. Walter Antônio Fontana, 783<br>
+                        Vila Claudia - CEP 19815-340<br>
+                        Assis - SP
+                    </p>
+                </div>
+
+                <a href="https://www.google.com/maps/place/CT+Prime+%7C+Academia+em+Assis/@-22.6552707,-50.3978561,842m/data=!3m1!1e3!4m15!1m8!3m7!1s0x949539aea54a7529:0x52318d29cd4aeab3!2sAv.+Valter+Ant%C3%B4nio+Fontana,+783+-+Vila+Claudia,+Assis+-+SP,+19815-340!3b1!8m2!3d-22.6552757!4d-50.3952812!16s%2Fg%2F11s9hjym4m!3m5!1s0x9495396aacda8feb:0x2ad7933a114923ce!8m2!3d-22.6552757!4d-50.3952812!16s%2Fg%2F11xg56h6c8?entry=ttu&g_ep=EgoyMDI2MDMzMC4wIKXMDSoASAFQAw%3D%3D" 
+                   class="btn-rota">
+                     COMO CHEGAR
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÃO DE VOLTAR PADRONIZADO -->
+    <div class="footer-controles">
+        <a href="index.html" class="btn-voltar">VOLTAR</a>
+    </div>
+
+</body>
+</html>

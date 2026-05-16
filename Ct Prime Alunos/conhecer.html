@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conheça a CT PRIME</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            background: #000;
+            color: #fff;
+            font-family: 'Montserrat', sans-serif;
+            text-align: center;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden; /* Mantém o scroll travado */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .header-fotos {
+            padding: 20px 20px 5px 20px;
+            background: linear-gradient(to bottom, #1b1f54, #000);
+            flex-shrink: 0;
+        }
+
+        h1 { font-weight: 900; font-size: 2.2rem; text-transform: uppercase; margin: 0; }
+        p { color: #ccc; margin-top: 2px; margin-bottom: 0; font-size: 0.9rem; }
+
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 18px; 
+            padding: 10px 25px;
+            max-width: 1050px; 
+            margin: 0 auto;
+            flex-grow: 1;
+            align-content: center;
+            justify-content: center;
+            width: calc(100% - 50px);
+        }
+
+        .foto-item {
+            width: 100%;
+            aspect-ratio: 1 / 1; 
+            max-height: 26vh; 
+            background-color: #111;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 2px solid transparent;
+            transition: 0.3s;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+        }
+
+        .foto-item:hover {
+            border-color: #1b1f54;
+            transform: scale(1.05);
+        }
+
+        .foto-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .footer-controles {
+            padding-bottom: 25px;
+            flex-shrink: 0;
+        }
+
+        .btn-voltar {
+            display: inline-block;
+            margin: 0 auto;
+            padding: 12px 30px;
+            background: #1b1f54;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 900;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        /* AJUSTADO: Agora inverte as cores corretamente para branco e preto no hover */
+        .btn-voltar:hover { 
+            background: #ffffff; 
+            color: #000000; 
+        }
+        
+        @media (max-height: 650px) {
+            h1 { font-size: 1.8rem; }
+            .galeria { gap: 10px; }
+            .foto-item { max-height: 22vh; } 
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-fotos">
+        <h1>Nossa Estrutura</h1>
+        <p>O melhor ambiente de Assis para o seu treino.</p>
+    </div>
+
+    <div class="galeria">
+        <div class="foto-item">
+            <img src="IMG_1663.JPG.jpeg" alt="Estrutura CT Prime">
+        </div>
+        <div class="foto-item">
+            <img src="IMG_1661.JPG.jpeg" alt="Pesos Livres">
+        </div>
+        <div class="foto-item">
+            <img src="IMG_1662.JPG.jpeg" alt="Área de Cardio">
+        </div>
+        <div class="foto-item">
+            <img src="IMG_1664.JPG.jpeg" alt="Nossas Aulas">
+        </div>
+        <div class="foto-item">
+            <img src="imgfrente.jpeg" alt="Fachada">
+        </div>
+        <div class="foto-item">
+            <img src="Imgeqp.jpeg" alt="Equipamentos">
+        </div>
+    </div>
+
+    <div class="footer-controles">
+        <a href="index.html" class="btn-voltar">VOLTAR</a>
+    </div>
+
+</body>
+</html>
